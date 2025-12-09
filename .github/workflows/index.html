@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>World Gym Fitness - Transform Your Body</title>
+        <link rel="icon"
+            href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>"
+            type="image/svg+xml">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <link rel="stylesheet" href="./style.css">
+        <link rel="stylesheet" href="./responsive.css">
+    </head>
+    <body>
+        <!-- Skip link for keyboard and screen readers -->
+        <a href="#main-content" class="sr-only">Skip to main content</a>
+
+        <!-- Top Navigation -->
+        <nav class="top-nav" aria-label="Main navigation">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="logo">
+                        <a href="index.html" style="text-decoration: none;"
+                           aria-label="World Gym Fitness home">
+                            <i class="fas fa-dumbbell me-2" aria-hidden="true"></i>
+                            <strong>WORLD GYM</strong> FITNESS
+                        </a>
+                    </div>
+                    <div class="search-container">
+                        <input type="text" class="search-bar"
+                            placeholder="Search workouts, trainers..."
+                            aria-label="Search workouts and trainers">
+                        <i class="fas fa-search search-icon" aria-hidden="true"></i>
+                    </div>
+                    <div class="top-nav-links">
+                        <a href="#" class="nav-link focus-zoom" data-page="home">Home</a>
+                        <a href="#" class="nav-link focus-zoom"
+                            data-page="membership">Membership</a>
+                        <a href="#" class="nav-link focus-zoom"
+                            data-page="classes">Classes</a>
+                        <a href="#" class="nav-link focus-zoom" data-page="login">Login</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <div class="main-container">
+            <!-- Left Navigation -->
+            <div class="left-nav" role="navigation" aria-label="Sidebar navigation">
+                <a href="#" class="nav-link active focus-zoom" data-page="home">
+                    <i class="fas fa-home me-2" aria-hidden="true"></i>Home
+                </a>
+                <a href="#" class="nav-link focus-zoom" data-page="about">
+                    <i class="fas fa-info-circle me-2" aria-hidden="true"></i>About Us
+                </a>
+                <a href="#" class="nav-link focus-zoom" data-page="services">
+                    <i class="fas fa-dumbbell me-2" aria-hidden="true"></i>Services
+                </a>
+                <a href="#" class="nav-link focus-zoom" data-page="trainers">
+                    <i class="fas fa-users me-2" aria-hidden="true"></i>Trainers
+                </a>
+                <a href="#" class="nav-link focus-zoom" data-page="classes">
+                    <i class="fas fa-running me-2" aria-hidden="true"></i>Classes
+                </a>
+                <a href="#" class="nav-link focus-zoom" data-page="membership">
+                    <i class="fas fa-id-card me-2" aria-hidden="true"></i>Membership
+                </a>
+                <a href="#" class="nav-link focus-zoom" data-page="contact">
+                    <i class="fas fa-map-marker-alt me-2" aria-hidden="true"></i>Contact
+                </a>
+                <a href="#" class="nav-link focus-zoom" data-page="signup">
+                    <i class="fas fa-user-plus me-2" aria-hidden="true"></i>Sign Up
+                </a>
+            </div>
+
+            <!-- Content Area -->
+            <div class="content-area" id="main-content" role="main" tabindex="-1">
+
+                <!-- Home Page -->
+                <div id="home-page" class="page active">
+                    <section class="hero-section">
+                        <div class="hero-content">
+                            <h1 class="hero-title">TRANSFORM YOUR BODY,
+                                TRANSFORM YOUR LIFE</h1>
+
+                            <!-- ⭐ UPDATED: EyeComfort Zoom Enabled -->
+                            <p class="hero-subtitle zoomable-text">
+                                Join World Gym Fitness today and become the strongest version of
+                                yourself with state-of-the-art equipment and expert trainers.
+                            </p>
+
+                            <div class="hero-buttons">
+                                <button class="btn btn-primary btn-lg focus-zoom">Start
+                                    Free Trial</button>
+                                <button
+                                    class="btn btn-outline-light btn-lg focus-zoom"
+                                    id="viewMembershipBtn"
+                                    onclick="showPage('membership')">View
+                                    Membership</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="features-section py-5">
+                        <div class="container">
+                            <h2 class="text-center mb-5">WHY CHOOSE WORLD
+                                GYM?</h2>
+                            <div class="row">
+                                <div class="col-md-4 mb-4">
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-dumbbell" aria-hidden="true"></i>
+                                        </div>
+                                        <h4>Modern Equipment</h4>
+                                        <p>Latest fitness equipment from top
+                                            brands for maximum results</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-users" aria-hidden="true"></i>
+                                        </div>
+                                        <h4>Expert Trainers</h4>
+                                        <p>Certified personal trainers to guide
+                                            you every step of the way</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-4">
+                                    <div class="feature-card">
+                                        <div class="feature-icon">
+                                            <i class="fas fa-clock" aria-hidden="true"></i>
+                                        </div>
+                                        <h4>24/7 Access</h4>
+                                        <p>Work out on your schedule with
+                                            round-the-clock gym access</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="popular-classes py-5 bg-light">
+                        <div class="container">
+                            <h2 class="text-center mb-5">MOST POPULAR
+                                CLASSES</h2>
+                            <div class="row" id="popular-classes">
+                                <!-- Classes loaded by JavaScript -->
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="stats-section py-5" aria-label="Gym statistics">
+                        <div class="container">
+                            <div class="row text-center">
+                                <div class="col-md-3">
+                                    <h3 class="stat-number">5000+</h3>
+                                    <p>Happy Members</p>
+                                </div>
+                                <div class="col-md-3">
+                                    <h3 class="stat-number">50+</h3>
+                                    <p>Expert Trainers</p>
+                                </div>
+                                <div class="col-md-3">
+                                    <h3 class="stat-number">15+</h3>
+                                    <p>Fitness Classes</p>
+                                </div>
+                                <div class="col-md-3">
+                                    <h3 class="stat-number">24/7</h3>
+                                    <p>Gym Access</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="social-links text-center py-4">
+                        <a href="#" aria-label="Facebook"><i
+                                class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram"><i
+                                class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter"><i
+                                class="fab fa-twitter" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="YouTube"><i
+                                class="fab fa-youtube" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <!-- About Page -->
+                <div id="about-page" class="page">
+                    <div class="container py-5">
+                        <h1>About World Gym Fitness</h1>
+                        <p>We are dedicated to helping you achieve your fitness
+                            goals with state-of-the-art facilities and expert
+                            guidance.</p>
+
+                        <div class="row mt-5">
+                            <div class="col-md-6">
+                                <h3>Our Mission</h3>
+                                <p>To empower individuals to achieve their
+                                    fitness goals through state-of-the-art
+                                    facilities, expert guidance, and a
+                                    supportive community environment.</p>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Our Vision</h3>
+                                <p>To be the premier fitness destination where
+                                    every member discovers their potential and
+                                    achieves their goals.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services Page -->
+                <div id="services-page" class="page">
+                    <div class="container py-5">
+                        <h1>Our Services</h1>
+                        <div class="row mt-4">
+                            <div class="col-md-4 mb-4">
+                                <div class="card service-card">
+                                    <div class="service-img">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                            alt="Personal Training">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Personal
+                                            Training</h5>
+                                        <p class="card-text">One-on-one training
+                                            sessions with certified personal
+                                            trainers.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card service-card">
+                                    <div class="service-img">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                            alt="Group Classes">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Group
+                                            Classes</h5>
+                                        <p class="card-text">Dynamic group
+                                            workouts for all fitness levels.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card service-card">
+                                    <div class="service-img">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                            alt="Cardio Zone">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Cardio Zone</h5>
+                                        <p class="card-text">State-of-the-art
+                                            cardio equipment for effective
+                                            workouts.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trainers Page -->
+                <div id="trainers-page" class="page">
+                    <div class="container py-5">
+                        <h1>Our Expert Trainers</h1>
+                        <div class="row mt-4">
+                            <div class="col-md-4 mb-4">
+                                <div class="card trainer-card">
+                                    <div class="trainer-img">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                            alt="Trainer John">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">John Smith</h5>
+                                        <p class="card-text">Strength Training
+                                            Specialist</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card trainer-card">
+                                    <div class="trainer-img">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1594381898411-846e7d193883?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                            alt="Trainer Sarah">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Sarah
+                                            Johnson</h5>
+                                        <p class="card-text">Yoga & Pilates
+                                            Instructor</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card trainer-card">
+                                    <div class="trainer-img">
+                                        <img
+                                            src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                                            alt="Trainer Mike">
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Mike Davis</h5>
+                                        <p class="card-text">HIIT & Cardio
+                                            Specialist</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Classes Page -->
+                <div id="classes-page" class="page">
+                    <div class="container py-5">
+                        <h1>Fitness Classes</h1>
+                        <div class="row mt-4" id="classes-container">
+                            <!-- Classes loaded by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Membership Page -->
+                <div id="membership-page" class="page">
+                    <div class="container py-5">
+                        <h1>Membership Plans</h1>
+                        <div class="row mt-4">
+                            <div class="col-md-4 mb-4">
+                                <div class="card membership-card">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Basic</h5>
+                                        <h3
+                                            class="price">$29<span>/month</span></h3>
+                                        <ul class="list-unstyled">
+                                            <li>Gym Access</li>
+                                            <li>Locker Room</li>
+                                            <li>Basic Equipment</li>
+                                        </ul>
+                                        <button class="btn btn-primary focus-zoom">Choose
+                                            Plan</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card membership-card featured">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Premium</h5>
+                                        <h3
+                                            class="price">$49<span>/month</span></h3>
+                                        <ul class="list-unstyled">
+                                            <li>All Basic Features</li>
+                                            <li>Unlimited Classes</li>
+                                            <li>Personal Training</li>
+                                        </ul>
+                                        <button class="btn btn-primary focus-zoom">Choose
+                                            Plan</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4">
+                                <div class="card membership-card">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Elite</h5>
+                                        <h3
+                                            class="price">$79<span>/month</span></h3>
+                                        <ul class="list-unstyled">
+                                            <li>All Premium Features</li>
+                                            <li>Unlimited Training</li>
+                                            <li>Priority Booking</li>
+                                        </ul>
+                                        <button class="btn btn-primary focus-zoom">Choose
+                                            Plan</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Page -->
+                <div id="contact-page" class="page">
+                    <div class="container py-5">
+                        <h1>Contact Us</h1>
+                        <div class="row mt-4">
+                            <div class="col-md-6">
+                                <div class="form-container">
+                                    <div class="form-group">
+                                        <label for="name">Name</label>
+                                        <input type="text" id="name"
+                                            class="form-control"
+                                            placeholder="Your Name">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">Email</label>
+                                        <input type="email" id="email"
+                                            class="form-control"
+                                            placeholder="Your Email">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="message">Message</label>
+                                        <textarea id="message"
+                                            class="form-control" rows="5"
+                                            placeholder="Your Message"
+                                            maxlength="1250"></textarea>
+                                        <div class="text-limit"><span
+                                                id="char-count">0</span>/250
+                                            words (1250 characters)</div>
+                                    </div>
+                                    <button class="btn btn-primary w-100 focus-zoom">Send
+                                        Message</button>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <h3>Our Location</h3>
+                                <div class="map-container">
+                                    <div id="map" role="img"
+                                         aria-label="Map showing World Gym Fitness location"></div>
+                                </div>
+                                <div class="mt-3">
+                                    <p><i
+                                        class="fas fa-map-marker-alt me-2"
+                                        aria-hidden="true"></i>
+                                        123 Fitness Street, Sports City</p>
+                                    <p><i class="fas fa-phone me-2"
+                                        aria-hidden="true"></i> +1
+                                        (555) 123-4567</p>
+                                    <p><i class="fas fa-envelope me-2"
+                                        aria-hidden="true"></i>
+                                        info@worldgym.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Login Page -->
+                <div id="login-page" class="page">
+                    <div class="container py-5">
+                        <div class="row justify-content-center">
+                            <div class="col-md-6">
+                                <div class="form-container">
+                                    <h2 class="text-center mb-4">User Login</h2>
+                                    <div class="form-group">
+                                        <label
+                                            for="login-username">Username</label>
+                                        <input type="text" id="login-username"
+                                            class="form-control"
+                                            placeholder="Enter your username or email">
+                                    </div>
+                                    <div class="form-group">
+                                        <label
+                                            for="login-password">Password</label>
+                                        <input type="password"
+                                            id="login-password"
+                                            class="form-control"
+                                            placeholder="Enter your password">
+                                        <span class="password-toggle"
+                                            id="login-toggle">
+                                            <i class="far fa-eye" aria-hidden="true"></i>
+                                        </span>
+                                    </div>
+                                    <div
+                                        class="d-flex justify-content-between align-items-center mb-3">
+                                        <div class="form-check">
+                                            <input type="checkbox"
+                                                class="form-check-input"
+                                                id="remember">
+                                            <label class="form-check-label"
+                                                for="remember">Remember
+                                                me</label>
+                                        </div>
+                                        <a href="#" id="forgot-password">Forgot
+                                            Password?</a>
+                                    </div>
+                                    <button
+                                        class="btn btn-primary w-100 mb-3 focus-zoom"
+                                        id="login-btn">Login</button>
+                                    <p class="text-center">Don't have an
+                                        account? <a href="#" class="page-link"
+                                            data-page="signup">Sign up
+                                            here</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sign Up Page -->
+                <div id="signup-page" class="page">
+                    <div class="container py-5">
+                        <div class="row justify-content-center">
+                            <div class="col-md-8">
+                                <div class="form-container">
+                                    <h2 class="text-center mb-4">Create
+                                        Account</h2>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label for="signup-name">Full
+                                                    Name</label>
+                                                <input type="text"
+                                                    id="signup-name"
+                                                    class="form-control"
+                                                    placeholder="Enter your full name">
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label
+                                                    for="signup-username">Username</label>
+                                                <input type="text"
+                                                    id="signup-username"
+                                                    class="form-control"
+                                                    placeholder="Choose a username">
+                                                <div
+                                                    class="validation-message error"
+                                                    id="username-error">Username
+                                                    cannot be "admin"</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="signup-email">Email</label>
+                                        <input type="email" id="signup-email"
+                                            class="form-control"
+                                            placeholder="Enter your email">
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label
+                                                    for="signup-password">Password</label>
+                                                <input type="password"
+                                                    id="signup-password"
+                                                    class="form-control"
+                                                    placeholder="Create a password">
+                                                <span class="password-toggle"
+                                                    id="signup-toggle">
+                                                    <i class="far fa-eye" aria-hidden="true"></i>
+                                                </span>
+                                                <div id="password-strength"
+                                                    class="validation-message"></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label
+                                                    for="confirm-password">Confirm
+                                                    Password</label>
+                                                <input type="password"
+                                                    id="confirm-password"
+                                                    class="form-control"
+                                                    placeholder="Confirm your password">
+                                                <div
+                                                    class="validation-message error"
+                                                    id="password-error">Passwords
+                                                    do not match</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number</label>
+                                        <input type="tel" id="phone"
+                                            class="form-control"
+                                            placeholder="Enter your phone number">
+                                    </div>
+                                    <div class="form-group">
+                                        <div class="captcha-container">
+                                            <input type="checkbox" id="captcha">
+                                            <label for="captcha">I'm not a
+                                                robot</label>
+                                        </div>
+                                    </div>
+                                    <div class="form-check mb-3">
+                                        <input type="checkbox"
+                                            class="form-check-input" id="terms">
+                                        <label class="form-check-label"
+                                            for="terms">I agree to the <a
+                                                href="#">Terms and
+                                                Conditions</a></label>
+                                    </div>
+                                    <button class="btn btn-primary w-100 focus-zoom"
+                                        id="signup-btn">Create Account</button>
+                                    <p class="text-center mt-3">Already have an
+                                        account? <a href="#" class="page-link"
+                                            data-page="login">Login here</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Advertisement -->
+            <div class="right-ad">
+                <div class="ad-box">
+                    <h4>Special Offer!</h4>
+                    <p>Get 20% off on premium membership. Limited time only.</p>
+                    <button class="btn btn-light mt-3 focus-zoom">Claim Offer</button>
+                </div>
+                <div class="ad-box">
+                    <h4>Personal Training</h4>
+                    <p>Book your first session and get 50% discount.</p>
+                    <button class="btn btn-light mt-3 focus-zoom">Book Now</button>
+                </div>
+                <div class="ad-box">
+                    <h4>New Classes</h4>
+                    <p>Yoga, Pilates, and HIIT classes starting this week.</p>
+                    <button class="btn btn-light mt-3 focus-zoom">View Schedule</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <div class="scroll-top" id="scrollTop"
+             role="button" aria-label="Scroll to top" tabindex="0">
+            <i class="fas fa-chevron-up" aria-hidden="true"></i>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-white py-4">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p>&copy; 2024 World Gym Fitness. All rights
+                            reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <a href="#" class="text-white me-3" aria-label="Facebook">
+                            <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="text-white me-3" aria-label="Instagram">
+                            <i class="fab fa-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" class="text-white" aria-label="Twitter">
+                            <i class="fab fa-twitter" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="./products.js"></script>
+        <script src="./auth.js"></script>
+        <script src="./scripty.js"></script>
+        <!-- Cookie Consent Banner -->
+<div class="cookie-consent" id="cookieConsent" role="dialog" aria-live="polite" aria-modal="true" aria-label="Cookie consent">
+    <div class="cookie-consent__icon">
+        <i class="fas fa-cookie-bite" aria-hidden="true"></i>
+    </div>
+    <div class="cookie-consent__content">
+        <h3>Cookies Consent</h3>
+        <p>
+            This website uses cookies to help you have a better and more comfortable browsing experience.
+            <a href="#" class="cookie-consent__link">Read more</a>
+        </p>
+        <div class="cookie-consent__actions">
+            <button class="btn btn-primary focus-zoom" id="cookie-accept">Accept</button>
+            <button class="btn btn-outline-light focus-zoom" id="cookie-decline">Decline</button>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
